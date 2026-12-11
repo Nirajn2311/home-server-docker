@@ -48,7 +48,7 @@ services:
     network_mode: service:gluetun
 
   prowlarr:
-    image: ghcr.io/hotio/prowlarr:release-3.1.0.5799@sha256:862d1bd93b7a8bc1ceaa63dccc01c4eaa27c7e32a3824f94be2c240d4ef523ae
+    image: ghcr.io/hotio/prowlarr:release-3.1.0.5799@sha256:d892ed84d84c44fd2313e273344abae11709758b6cef0ccc9df967ac13eb6778
     container_name: prowlarr
     restart: unless-stopped
     env_file: .env
