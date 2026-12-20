@@ -16,7 +16,7 @@ services:
       - /dev/net/tun:/dev/net/tun
 
   qbittorrent:
-    image: linuxserver/qbittorrent:5.3.1@sha256:bed7ec2b4268d7a904c864440a78c18ecc53e6b7e054413e9d1c99afb8c7f163
+    image: linuxserver/qbittorrent:5.3.1@sha256:28815c59056685ecaa8a5daa56c632912093f834268f29763bb51c48600167fc
     container_name: qbittorrent
     network_mode: service:gluetun
     restart: unless-stopped
