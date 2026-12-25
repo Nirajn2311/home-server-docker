@@ -1,7 +1,7 @@
 version: "3"
 services:
   dozzle-agent-niraj:
-    image: amir20/dozzle:v11.6.1@sha256:9acf3d1fbaa75807432d9c88a66f237b276e587cf02d6b0bcb7cfa8df569f56d
+    image: amir20/dozzle:v11.6.7@sha256:2bfe2e4a8616969a5a6e640a9c56919b11ac10257537d05ce4d250fede45a4b9
     command: agent
     environment:
       - DOZZLE_HOSTNAME=niraj
@@ -15,7 +15,7 @@ services:
       - /var/run/docker.sock:/var/run/docker.sock:ro
 
   dozzle-agent-nandish:
-    image: amir20/dozzle:v11.6.1@sha256:9acf3d1fbaa75807432d9c88a66f237b276e587cf02d6b0bcb7cfa8df569f56d
+    image: amir20/dozzle:v11.6.7@sha256:2bfe2e4a8616969a5a6e640a9c56919b11ac10257537d05ce4d250fede45a4b9
     command: agent
     environment:
       - DOZZLE_HOSTNAME=nandish
@@ -29,7 +29,7 @@ services:
       - /run/user/1001/docker.sock:/var/run/docker.sock:ro
 
   dozzle:
-    image: amir20/dozzle:v11.6.1@sha256:9acf3d1fbaa75807432d9c88a66f237b276e587cf02d6b0bcb7cfa8df569f56d
+    image: amir20/dozzle:v11.6.7@sha256:2bfe2e4a8616969a5a6e640a9c56919b11ac10257537d05ce4d250fede45a4b9
     container_name: dozzle
     environment:
       - DOZZLE_AUTH_PROVIDER=simple
