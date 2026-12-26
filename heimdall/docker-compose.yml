@@ -1,7 +1,7 @@
 version: "3"
 services:
   heimdall:
-    image: linuxserver/heimdall:2.8.5@sha256:05814ef2ee0ad03643050133f447983b31a9f9ac87cfed1bff8ec8e21415ac88
+    image: linuxserver/heimdall:2.8.8@sha256:93133c855969ed6db1ca9ec4ffdf23d78d5e6edac7bd795d3a200447d4017d80
     container_name: heimdall
     restart: always
     environment:
