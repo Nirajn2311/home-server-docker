@@ -93,7 +93,7 @@ services:
       - prowlarr
 
   bazarr:
-    image: ghcr.io/hotio/bazarr:release-v1.6.2@sha256:ec5a97b73c962abdf1b753b09ae5affc592052060aa8ca2ff26a3f7d98fde180
+    image: ghcr.io/hotio/bazarr:release-v1.6.3@sha256:3f98dda72ed461e5ce8cba235b2043278ff85f9025bac78c4f67cd45e58d0f9c
     container_name: bazarr
     restart: unless-stopped
     logging:
